@@ -20,6 +20,7 @@ window.CONFIG = {
   canciones: [
     // { titulo: "Nuestra Canción", artista: "", archivo: "music/cancion1.mp3" },
     // { titulo: "Otra canción",    artista: "", archivo: "music/cancion2.mp3" },
+     { titulo: "Pikito", artista: "", archivo: "music/pikito.mp3" },
   ],
 
   /* ---------- NUESTRA HISTORIA ----------
