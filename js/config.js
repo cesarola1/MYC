@@ -70,18 +70,18 @@ Puedes escribir todos los párrafos que quieras.`,
 
   /* ---------- RAZONES POR LAS QUE TE AMO ---------- */
   razones: [
-    "Porque tu sonrisa me arregla hasta el peor día.",
-    "Por la forma tan bonita en que me miras.",
-    "Porque contigo me siento en casa.",
-    "Por tu risa, la que más me gusta en el mundo.",
+    "Por soportarme cada dia.",
+    "Por la forma tan bonita que tienes de mirarme.",
+    "Porque contigo me siento como un niño.",
+    "Por tu risa.",
     "Porque me haces querer ser mejor cada día.",
     "Por cuidarme incluso cuando no me doy cuenta.",
-    "Porque contigo hasta lo cotidiano es bonito.",
-    "Por tu ternura con todos los que quieres.",
-    "Por todos los planes que todavía nos faltan.",
-    "Porque eres mi persona favorita y mi mejor compañía.",
-    "Porque me enseñaste lo que es amar de verdad.",
-    "Por existir, y por haberte cruzado en mi camino."
+    "Porque te quiero ver lograr todo.",
+    "Por tu paciencia.",
+    "Porque quiero que seas tu, siempre.",
+    "Porque eres lo que mas necesito.",
+    "Porque me demustras siempre tu amor.",
+    "Por existir chiquita, y por haber subido esa nota."
   ],
 
   /* ---------- CARTA ---------- */
