@@ -1,0 +1,61 @@
+DESCUBRE TU SORPRESA - Guía rápida
+===================================
+
+CONTENIDO
+  index.html        la página
+  css/style.css     colores y animaciones
+  js/app.js         funcionamiento (no hace falta tocarlo)
+  js/config.js      ✏️ AQUÍ cambias textos, canciones, regalos, contraseña
+  img/              los gatitos
+  music/            pon aquí tus canciones (.mp3 o .m4a)
+  photos/           pon aquí tu foto sorpresa y las demás fotos
+
+
+1) TU FOTO SORPRESA (la que sale al abrir el regalo final)
+   Guarda la foto en la carpeta photos con el nombre:  sorpresa.jpg
+   (también sirve sorpresa.png, sorpresa.jpeg o sorpresa.webp)
+   La frase que sale debajo se cambia en js/config.js -> textoFoto
+
+2) CONTRASEÑA DEL REGALO FINAL
+   Ya viene puesta: 28122026
+   Para cambiarla: js/config.js -> contrasena
+   (Los puntitos del teclado se ajustan solos a la longitud.)
+
+3) CANCIONES (se pueden tener varias y cambiar desde la página)
+   Opción A - desde el celular, sin tocar archivos:
+     Toca la barra de música de arriba (nota ♪) -> "＋ Agregar canción"
+     y elige las canciones de tu teléfono. Se quedan guardadas en ese
+     teléfono y navegador. Con la "✕" las quitas.
+   Opción B - dentro de la carpeta:
+     1. Copia tus .mp3 a la carpeta music/
+     2. Abre js/config.js y en "canciones" agrega una línea por canción:
+        { titulo: "Nuestra Canción", artista: "Nombre", archivo: "music/nuestra-cancion.mp3" },
+   En el reproductor puedes: pausar, siguiente/anterior, aleatorio,
+   repetir, mover la barra y elegir canción de la lista.
+   (Por reglas de iPhone, la música empieza cuando toca "Toca para abrir".)
+
+4) TEXTOS, REGALOS, HISTORIA, RAZONES Y CARTA
+   Todo está en js/config.js. Solo cambia lo que está entre comillas.
+   - Regalos: son 7 y se abren al tocarlos. En la pantalla no se ve el nombre; el
+     "nombre" sale como título al abrirlo. Cambia estilo (pink / green / red / check),
+     icono (emoji) y mensaje.
+     Puedes agregar una foto dentro de cada regalo: foto: "photos/regalo1.jpg"
+   - Historia: es un solo recuadro; escribe tu historia en js/config.js -> historia -> texto.
+     Puedes poner una foto con foto: "photos/historia.jpg" y, si pones
+     fechaInicio: "2024-02-14", sale el contador "Llevamos X días juntos".
+   - Carta: cambia el texto en carta -> texto (usa \n para saltos de línea).
+
+5) CÓMO VERLA EN EL iPHONE
+   Una página con música necesita estar publicada en internet (es gratis):
+   - Netlify Drop: entra a app.netlify.com/drop y arrastra la carpeta completa.
+     Te da un link para abrir en Safari.
+   - o GitHub Pages / Cloudflare Pages.
+   Después en Safari: Compartir -> "Añadir a pantalla de inicio" y se abre
+   como una app a pantalla completa.
+   Para probar en la computadora: abre una terminal en esta carpeta y corre
+       python3 -m http.server 8000
+   y entra a http://localhost:8000
+
+NOTA: la contraseña está dentro del código de la página, así que sirve para
+la sorpresa pero no es seguridad de verdad (alguien que sepa ver el código
+la podría encontrar).

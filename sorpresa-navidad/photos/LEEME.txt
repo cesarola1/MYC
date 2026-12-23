@@ -1,0 +1,2 @@
+Pon aquí tu foto sorpresa con el nombre: sorpresa.jpg  (o .png / .jpeg / .webp)
+Aquí también puedes guardar las fotos de la historia y de los regalos y llamarlas desde js/config.js.
