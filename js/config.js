@@ -20,7 +20,11 @@ window.CONFIG = {
   canciones: [
     // { titulo: "Nuestra Canción", artista: "", archivo: "music/cancion1.mp3" },
     // { titulo: "Otra canción",    artista: "", archivo: "music/cancion2.mp3" },
-     { titulo: "Pikito", artista: "", archivo: "music/pikito.mp3" },
+      { titulo: "Pikito",           artista: "",                archivo: "music/pikito.mp3" },
+    { titulo: "Always Forever",   artista: "Cults",           archivo: "music/Cults - Always Forever.mp3" },
+    { titulo: "Entombed",         artista: "Deftones",        archivo: "music/Deftones - Entombed.mp3" },
+    { titulo: "Manos en el ano",  artista: "",                archivo: "music/Manos en el ano.mp3" },
+    { titulo: "Reflections",      artista: "The Neighbourhood", archivo: "music/The Neighbourhood - Reflections.mp3" },
   ],
 
   /* ---------- NUESTRA HISTORIA ----------
