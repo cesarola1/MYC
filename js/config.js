@@ -51,22 +51,6 @@ Puedes escribir todos los párrafos que quieras.`,
      icono: un emoji, o "svg:hydrangea" / "svg:candy"
      foto: opcional, ej. "photos/regalo1.jpg" (aparece dentro del regalo al abrirlo)
   */
-  regalos: [
-    { nombre: "Rosas Hydrangea", estilo: "pink", icono: "svg:hydrangea",
-      mensaje: "Estas flores son para ti, porque nadie las merece más.\nCada pétalo guarda un “gracias por existir” escondido. 💗", foto: "" },
-    { nombre: "Turin de Menta", estilo: "green", icono: "svg:candy",
-      mensaje: "Dulce, fresquito y especial… como tú.\nContigo hasta lo más sencillo sabe a Navidad. 🎄", foto: "" },
-    { nombre: "Enchiladas Suizas", estilo: "red", icono: "🍽️",
-      mensaje: "Una mesa para dos, buena comida y tu risa:\nese es mi plan favorito del mundo. ❤️", foto: "" },
-    { nombre: "Saturno", estilo: "green", icono: "🪐",
-      mensaje: "Te quiero hasta Saturno, con todo y sus anillos.\nY si algún día me pides la luna, también le echo ganas. 🪐", foto: "" },
-    { nombre: "Kinder del Bueno", estilo: "check", icono: "🍫",
-      mensaje: "Lo bueno se comparte… pero este te lo doy entero,\nporque eres lo mejor que me ha pasado. 🍫", foto: "" },
-    { nombre: "Kiwi, Fresas y Uvas Verdes", estilo: "green", icono: "🥝🍓🍇",
-      mensaje: "Porque me encanta consentirte con lo que te gusta.\nSiempre habrá un detalle rico esperándote. 🍓", foto: "" },
-    { nombre: "Tarta de Mermelada", estilo: "pink", icono: "🍰",
-      mensaje: "Una rebanada de cielo para la persona más dulce de mi vida.\nHecha con mucho amor (y mucha mermelada). 🍰", foto: "" }
-  ],
 
   /* ---------- RAZONES POR LAS QUE TE AMO ---------- */
   razones: [
